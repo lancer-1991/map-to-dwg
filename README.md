@@ -1,11 +1,21 @@
 # Map to DWG
 
+[简体中文](README.zh-CN.md) · [English](README.md) · [Contributing](CONTRIBUTING.md) · [v1.0.1](CHANGELOG.md)
+
 Convert a color-coded raster map or an AMap (Gaode) screenshot into a layered AutoCAD drawing on Windows. The converter traces contours, triangulates fills and sends drawing commands to a running AutoCAD instance in batches. The desktop interface is in Simplified Chinese.
 
 | Entry point | Input | Processing |
 | --- | --- | --- |
 | `app.py` | Classified map with red buildings, yellow roads, blue water and purple background | Local color thresholds and geometry, no OCR required |
 | `gaode_app.py` | Light-theme AMap screenshot | Local color classification and RapidOCR for editable Chinese labels |
+
+## Inspect a courtyard and a bridge
+
+![Synthetic blocks](examples/blocks.png)
+
+Open the [sample PNG](examples/blocks.png) in app.py. Look for seven red buildings, including a courtyard at lower left. The yellow road continues across the river. Check that the courtyard remains open and the blue water ends on both sides of the bridge.
+
+See [test instructions](CONTRIBUTING.md).
 
 ## Quick start
 
